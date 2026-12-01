@@ -3,7 +3,7 @@
 # product partition
 
 # AiAi
-product/priv-app/AICorePrebuilt-aicore_20260302.01_RC00/AICorePrebuilt-aicore_20260302.01_RC00.apk;PRESIGNED
+product/priv-app/AICorePrebuilt-aicore_20260703.00_RC01/AICorePrebuilt-aicore_20260703.00_RC01.apk;PRESIGNED
 product/priv-app/DeviceIntelligenceNetworkPrebuiltAstrea/DeviceIntelligenceNetworkPrebuiltAstrea.apk;PRESIGNED
 product/priv-app/DevicePersonalizationAiAiPrebuiltPixel2023/DevicePersonalizationAiAiPrebuiltPixel2023.apk;PRESIGNED
 
@@ -15,7 +15,6 @@ product/etc/firmware/music_detector.sound_model_2
 product/etc/firmware/music_detector.sound_model_tflite
 
 # Camera extensions
-product/etc/permissions/androidx.camera.extensions.impl.xml
 product/priv-app/PixelCameraServices/PixelCameraServices.apk;PRESIGNED
 
 # Camera services
@@ -106,9 +105,7 @@ system_ext/etc/init/vendor.google.whitechapel.audio.hal.parserservice.rc
 
 # Camera extensions
 system_ext/etc/permissions/com.google.android.camera.extensions.xml
-system_ext/etc/permissions/com.google.android.camerax.extensions.xml
 system_ext/framework/com.google.android.camera.extensions.jar
-system_ext/framework/com.google.android.camerax.extensions.jar
 
 # Camera services
 system_ext/app/PersistentBackgroundCameraServices/PersistentBackgroundCameraServices.apk
@@ -130,7 +127,7 @@ system_ext/bin/hw/vendor.google.edgetpu_app_service@1.0-service
 system_ext/etc/init/vendor.google.edgetpu_app_service@1.0-service.rc
 system_ext/etc/public.libraries-google.txt
 system_ext/etc/vintf/manifest/vendor.google.edgetpu_app_service@1.0-service.xml
-system_ext/lib64/com.google.edgetpu_app_service-V6-ndk.so
+system_ext/lib64/com.google.edgetpu_app_service-V10-ndk.so
 system_ext/lib64/com.google.edgetpu_vendor_service-V2-ndk.so
 
 # Hotword
@@ -144,7 +141,7 @@ system_ext/etc/permissions/com.shannon.rcsservice.xml
 system_ext/lib64/libmediaadaptor.so
 system_ext/lib64/libpixelimsmedia.so
 system_ext/lib64/vendor.google.whitechapel.audio.audioext@4.0.so
-system_ext/lib64/vendor.google.whitechapel.audio.extension-V8-ndk.so
+system_ext/lib64/vendor.google.whitechapel.audio.extension-V10-ndk.so
 system_ext/priv-app/PixelImsMediaService/PixelImsMediaService.apk
 system_ext/priv-app/PixelQualifiedNetworksService/PixelQualifiedNetworksService.apk
 system_ext/priv-app/ShannonIms/ShannonIms.apk;PRESIGNED
@@ -209,7 +206,3 @@ recovery/system/etc/vintf/manifest/android.hardware.boot-service.default_recover
 recovery/system/bin/hw/android.hardware.health-service.zuma_recovery
 recovery/system/etc/init/android.hardware.health-service.zuma_recovery.rc
 vendor/etc/vintf/manifest/android.hardware.health-service.zuma.xml:recovery/system/etc/vintf/manifest/android.hardware.health-service.zuma_recovery.xml
-
-# Rust - from CP2A.260805.005
-vendor/bin/dump/dump_modem|126ba65ea84c3fee868611f527aaed2312e4b2ad
-vendor/bin/gpuflag|7f1689f909dbc423b49f56b4192c5b2bb5501851
