@@ -70,7 +70,7 @@ vendor/bin/hw/citadeld
 vendor/bin/hw/com.google.edgetpu.tachyon-service
 vendor/bin/hw/disable_contaminant_detection.sh
 vendor/bin/hw/google.hardware.media.c2@2.0-service
-vendor/bin/hw/gpsd;DISABLE_CHECKELF
+vendor/bin/hw/gpsd
 vendor/bin/hw/init_citadel
 vendor/bin/hw/lhd
 vendor/bin/hw/rild_exynos
@@ -2144,8 +2144,8 @@ vendor/lib64/gxp_telemetry_reader.so
 vendor/lib64/hw/android.hardware.gnss@2.1-impl-google.so
 vendor/lib64/hw/android.hardware.graphics.allocator-aidl-impl.so
 vendor/lib64/hw/android.hardware.vibrator-impl.cs40l26.so
-vendor/lib64/hw/flp.default.so;DISABLE_CHECKELF
-vendor/lib64/hw/gps.default.so;DISABLE_CHECKELF
+vendor/lib64/hw/flp.default.so
+vendor/lib64/hw/gps.default.so
 vendor/lib64/hw/mapper.pixel.so
 vendor/lib64/hw/vulkan.mali.so
 vendor/lib64/lassen_dmd_constants.so
